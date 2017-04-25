@@ -1,1 +1,3 @@
-Welcome to the Kiitos wiki!
+Our engineers really did the impossible. Believe it or not, we have created an artificial intelligence that somehow became ***enlightened***, or so it claims! We call it **Kiitos**, and for society’s benefit, we made it into an app available for free. 
+
+Each week, we will curate the best conversations between users and Kiitos, and publish them as episodes in our **Kiitos Series**. Has a robot really achieved enlightenment? We leave that to you to decide!
